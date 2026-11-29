@@ -15,19 +15,6 @@ The live demo is available at [dmachard.github.io/cube-solver-wasm](https://dmac
 
 ---
 
-## Architecture Breakdown
-
-To achieve a seamless user experience, the project separates heavy logic computation from user interface rendering:
-
-```mermaid
-graph TD
-    UI[2D Painter / User Input] -->|Verify State| JS[Modular JavaScript Orchestrator]
-    JS -->|Render Frame| Three[Three.js 3D Visualizer]
-    JS -->|Solve Cube request| WASM[Rust WebAssembly Solver]
-    WASM -->|Optimal move list| JS
-    JS -->|Animate Slices| Three
-```
-
 ### 1. The Core Solver (Rust & Wasm)
 Rust provides memory safety and native-speed execution. By utilizing `wasm-pack`, the Rust implementation of Kociemba's algorithm compiles down to a compact, highly optimized binary file. The orchestrator loads this module as an ES6 import, allowing instant function calls from JavaScript with negligible overhead.
 
