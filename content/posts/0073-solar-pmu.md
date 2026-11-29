@@ -1,5 +1,5 @@
 ---
-title: "My first PCB in decades: an open-source solar PMU for low-power IoT (BQ25185 + 18650 + INA226)"
+title: "My first PCB in decades: an open-source solar PMU for low-power IoT"
 summary: "An open-source solar power management unit for 3.3 V IoT devices, with eight weeks of outdoor battery data."
 date: 2026-11-29T00:00:00+01:00
 draft: false
@@ -7,11 +7,11 @@ tags: ['pcb', 'solar', 'iot', 'esp32']
 pin: false
 ---
 
-# My first PCB in decades: an open-source solar PMU for low-power IoT (BQ25185 + 18650 + INA226), 8 weeks of real-world data
+# My first PCB in decades: an open-source solar PMU for low-power IoT
 
 I hadn't designed a circuit in decades. This is my first board since coming back to it: a solar power management unit for ultra-low-power IoT nodes (any 3.3 V device: ESP32, ...).
 
-[![My first PCB in decades: an open-source solar PMU for low-power IoT](https://github.com/dmachard/solar-pmu/raw/main/hardware/board_3d.png)
+![My first PCB in decades: an open-source solar PMU for low-power IoT](https://github.com/dmachard/solar-pmu/raw/main/hardware/board_3d.png)
 
 It has now been running outdoors for 8 weeks without interruption.
 
