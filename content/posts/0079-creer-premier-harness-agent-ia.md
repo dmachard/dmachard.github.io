@@ -1,7 +1,7 @@
 ---
 title: "Créer son premier harness pour un agent IA"
 summary: "Instructions, mémoire, skills, hooks, MCP et agents spécialisés : construire pas à pas un environnement de travail pour GitHub Copilot."
-date: 2026-12-28T10:00:00+01:00
+date: 2026-12-28T09:00:00+01:00
 draft: false
 tags: ['ia', 'copilot', 'agents', 'mcp', 'python', 'docker']
 pin: false
